@@ -1,0 +1,10 @@
+my_list =[1,2,3,5,7,6]
+print(len(my_list))
+my_list.append(8)
+print(my_list)
+count_of_two = my_list.count(2)
+print(count_of_two)
+new_list = my_list.copy()
+print(new_list)
+pop = my_list.pop(2)
+print (pop)
